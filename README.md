@@ -1,4 +1,4 @@
-nf# DocQuery — AI-Powered PDF Question Answering
+# DocQuery — AI-Powered PDF Question Answering
 
 **Ask questions about PDFs and receive context-aware answers with source-page citations.** An end-to-end retrieval-augmented generation (RAG) portfolio project using **FastAPI, Gemini embeddings (3,072 dimensions), PostgreSQL, and pgvector**.
 
