@@ -176,21 +176,6 @@ DocQuery/
 
 **Verified locally:** offline automated tests and the browser interface with stubbed API responses. **Not verified in this build environment:** live Gemini generation/embeddings, an actual PostgreSQL server, and a complete Docker run. Please complete the checklist before claiming live end-to-end performance or production readiness.
 
-## Publish to GitHub
-
-Create a **new empty public repository** named `docquery-rag-pdf-qa`, without adding a README. Open this extracted folder in VS Code and run:
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit: DocQuery RAG PDF Q&A"
-git branch -M main
-git remote add origin https://github.com/InformativeIron/DocQuery-RAG-PDF-QA.git
-git push -u origin main
-```
-
-Before committing, check that `.env`, `.venv`, or generated files aren't staged (`git status --short`).
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
